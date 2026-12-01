@@ -1,5 +1,5 @@
 from dataclasses import dataclass, field
-from errors import ScoreRangeError
+from .errors import ScoreRangeError
 
 @dataclass
 class TraineeRecord:
