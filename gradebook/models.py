@@ -24,6 +24,22 @@ class TraineeRecord:
         else:
             self.grade = 'F'
 
+    def to_dict(self) -> dict:
+        return {
+            "name": self.name,
+            "score": self.score,
+            "tags": self.tags,
+            "grade": self.grade
+        }
+
+    @classmethod
+    def from_dict(cls, data: dict) -> "TraineeRecord":
+        return cls(
+            name=data["name"],
+            score=data["score"],
+            tags=data.get("tags", [])
+        )
+
 # trainee = TraineeRecord("Test User", -50, ['python'])
 # print(trainee)
 # trainee = TraineeRecord("Test User", 85, ['python'])
