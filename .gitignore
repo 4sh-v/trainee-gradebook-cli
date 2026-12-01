@@ -2,3 +2,7 @@
 .env.example
 __pycache__/
 .DS_Store
+trainee.txt
+test-file.py
+gradebook.json
+.coverage

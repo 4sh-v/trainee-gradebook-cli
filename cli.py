@@ -83,10 +83,11 @@ def main() -> int:
 
     try:
         #Restore previously saved records if available
+
+        records: list[TraineeRecord] = []
+
         if Path(STATE_FILE).exists():
             records = load(STATE_FILE)
-        else:
-            records: list[TraineeRecord] = []
 
         if args.command == "load":
             records = load_file(args.file)
